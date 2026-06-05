@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f4f4f4;
+    line-height: 1.8;
+}
+
+header {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+.student {
+    display: flex;
+    gap: 25px;
+    background: rgb(250, 247, 247);
+    margin: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.image-box img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #003366;
+}
+
+.bio {
+    flex: 1;
+}
+
+.bio h2 {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+.bio h3 {
+    color: #0055aa;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.bio p {
+    text-align: justify;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    background-color: #003366;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .student {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-box img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .bio {
+        text-align: center;
+    }
+}
